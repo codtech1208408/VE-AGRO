@@ -175,6 +175,13 @@
         </div>
       </div>
 
+      <button class="hero-arrow prev" id="heroPrevBtn" aria-label="Previous slide">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="hero-arrow next" id="heroNextBtn" aria-label="Next slide">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
       <div class="hero-dots" id="heroDots" aria-label="Hero slide controls">
         <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
         <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
@@ -523,6 +530,73 @@
             <p>Quality, Transparency, Customer Satisfaction, Innovation &amp; Long-Term Relationships.</p>
           </article>
         </div>
+
+        <!-- Separate Management Vision & Director's Message -->
+        <div class="about-leadership-sections">
+          <article class="about-split-card reveal-up">
+            <div class="about-split-icon"><i class="fa-solid fa-compass"></i></div>
+            <div>
+              <span class="eyebrow-line">Leadership Direction</span>
+              <h3>Management Vision</h3>
+              <p>
+                Our leadership combines more than 20 years of hands-on poultry farming and civil construction heritage
+                from <strong>AARKAY ENTERPRISES</strong> with modern mechanical engineering and automated systems under
+                <strong>VE AGRO INDUSTRIES PRIVATE LIMITED</strong>, established in 2026.
+              </p>
+            </div>
+          </article>
+
+          <article class="about-split-card reveal-up">
+            <div class="about-split-icon blue"><i class="fa-solid fa-quote-left"></i></div>
+            <div>
+              <span class="eyebrow-line">From Our Directors</span>
+              <h3>Director's Message</h3>
+              <p>
+                Guided by our tagline <em>"Victory to Everyone – Growing Together, Building Together"</em>, we are
+                committed to supporting poultry farmers and entrepreneurs with dependable equipment, transparent
+                construction practices, and 24/7 technical assistance across Andhra Pradesh, Telangana, and Karnataka.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Our Strength Section -->
+        <div class="our-strength-grid reveal-up">
+          <div class="strength-visual">
+            <img src="assets/images/shed-construction.png" alt="VE AGRO Engineering & Construction Strength" />
+          </div>
+          <div class="strength-content">
+            <span class="eyebrow-line">Why Partners Trust Us</span>
+            <h2 class="section-heading left">Our Strength</h2>
+            <p class="body-text">
+              We bring together in-house equipment manufacturing, structural steel fabrication, civil engineering, and
+              turnkey project execution under one roof.
+            </p>
+            <div class="strength-points">
+              <div class="strength-item">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                  <strong>20+ Years Industry Experience</strong>
+                  <span>Deep practical expertise in Layer &amp; Broiler farming and shed construction.</span>
+                </div>
+              </div>
+              <div class="strength-item">
+                <i class="fa-solid fa-industry"></i>
+                <div>
+                  <strong>15 Completed Turnkey Projects</strong>
+                  <span>Proven execution across Andhra Pradesh, Telangana, and Karnataka.</span>
+                </div>
+              </div>
+              <div class="strength-item">
+                <i class="fa-solid fa-landmark"></i>
+                <div>
+                  <strong>Bank Loan &amp; Technical Support</strong>
+                  <span>Complete project planning, documentation guidance, and 24/7 support.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -537,7 +611,8 @@
 
       <div class="container section-pad">
         <div class="section-title-center reveal-up">
-          <h2 class="section-heading">Our Leadership</h2>
+          <span class="eyebrow-line">Core Leadership</span>
+          <h2 class="section-heading">Meet Our Core Team</h2>
           <p class="section-subheading">
             Experienced leadership driving engineering precision, project reliability, and farmer success
           </p>
@@ -734,6 +809,9 @@
                 <h3>EC Poultry Farm Construction</h3>
               </div>
               <p>Environmentally controlled poultry shed planning, insulation, and end-to-end construction.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="EC Poultry Farm Construction">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
 
@@ -745,6 +823,9 @@
                 <h3>Open Poultry Shed Construction</h3>
               </div>
               <p>Traditional and modern open-sided poultry farm infrastructure built for durability and airflow.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="Open Poultry Shed Construction">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
 
@@ -756,6 +837,9 @@
                 <h3>Civil Works &amp; Fabrication</h3>
               </div>
               <p>Civil construction, roofing, structural steel fabrication, and complete site infrastructure development.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="Civil Works & Structural Fabrication">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
 
@@ -767,6 +851,9 @@
                 <h3>Integrated Poultry Farming</h3>
               </div>
               <p>Farm planning, layout design, equipment selection, and ongoing technical guidance for growers.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="Integrated Poultry Farming">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
 
@@ -778,6 +865,9 @@
                 <h3>Equipment Installation &amp; Service</h3>
               </div>
               <p>Precision equipment installation, electrical support, and responsive after-sales maintenance.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="Equipment Installation & Maintenance">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
 
@@ -789,8 +879,30 @@
                 <h3>Turnkey Poultry Projects</h3>
               </div>
               <p>Complete poultry project solutions from initial layout planning to equipment installation and commissioning.</p>
+              <button class="btn btn-outline-blue btn-sm svc-enquire-btn" data-open-quote data-service="Turnkey Poultry Projects">
+                Enquire Service <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </div>
           </article>
+        </div>
+
+        <!-- Featured Service Image & Text Showcase -->
+        <div class="service-spotlight reveal-up">
+          <div class="spotlight-img">
+            <img src="assets/images/poultry-interior.png" alt="End-to-End Turnkey Poultry Shed Execution" />
+          </div>
+          <div class="spotlight-text">
+            <span class="eyebrow-line">End-to-End Execution</span>
+            <h3>From Site Planning to Farm Commissioning</h3>
+            <p>
+              With 15 completed turnkey projects across Andhra Pradesh, Telangana, and Karnataka, VE AGRO INDUSTRIES
+              PRIVATE LIMITED coordinates civil foundations, structural steel fabrication, equipment manufacturing,
+              electrical panels, and 24/7 after-sales support.
+            </p>
+            <button class="btn btn-primary" data-open-quote data-service="Turnkey Poultry Projects">
+              Request Turnkey Consultation <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
         </div>
 
         <!-- Bank Loan & Technical Assistance Detailed Block -->
@@ -929,18 +1041,22 @@
         <div class="gallery-grid" id="galleryGrid">
           <button class="gallery-item reveal-up" data-category="equipment" data-caption="Automatic Pan Feeding & Drinking Lines">
             <img src="assets/images/poultry-interior.png" alt="Automatic Pan Feeding Lines" />
+            <span class="gallery-caption-bar">Automatic Pan Feeding &amp; Drinking Lines</span>
             <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
           <button class="gallery-item reveal-up" data-category="equipment" data-caption="Poultry Feeding, Drinking & Ventilation Equipment">
             <img src="assets/images/equipment-studio.png" alt="Poultry Equipment" />
+            <span class="gallery-caption-bar">Feeding, Drinking &amp; Exhaust Equipment</span>
             <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
           <button class="gallery-item reveal-up" data-category="construction" data-caption="Structural Steel Truss Fabrication & Roofing">
             <img src="assets/images/shed-construction.png" alt="Poultry Shed Construction" />
+            <span class="gallery-caption-bar">Structural Steel &amp; Civil Construction</span>
             <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
           <button class="gallery-item reveal-up" data-category="projects infrastructure" data-caption="Completed Turnkey EC Poultry Farm Complex">
             <img src="assets/images/hero-farm.png" alt="Completed Turnkey Poultry Farm" />
+            <span class="gallery-caption-bar">Completed Turnkey EC Farm Complex</span>
             <span class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
         </div>
@@ -970,6 +1086,7 @@
               <img src="assets/images/poultry-interior.png" alt="Modern Poultry Farming Techniques" />
             </div>
             <div class="blog-content">
+              <span class="blog-cat-pill">Farming Guide</span>
               <h3>Modern Poultry Farming Techniques</h3>
               <p>A complete guide to improving bird health, feed conversion ratio, and farm productivity.</p>
               <div class="blog-meta">
@@ -986,6 +1103,7 @@
               <img src="assets/images/hero-farm.png" alt="Benefits of EC Poultry Sheds" />
             </div>
             <div class="blog-content">
+              <span class="blog-cat-pill">Infrastructure</span>
               <h3>Benefits of EC Poultry Sheds</h3>
               <p>Why environmentally controlled sheds with ventilation and cooling pads are the future of poultry farming.</p>
               <div class="blog-meta">
@@ -1002,6 +1120,7 @@
               <img src="assets/images/shed-construction.png" alt="Bank Loan for Poultry Farm" />
             </div>
             <div class="blog-content">
+              <span class="blog-cat-pill">Finance &amp; Planning</span>
               <h3>Bank Loan for Poultry Farm</h3>
               <p>Key project planning, civil estimates, and documentation guidance for poultry farm entrepreneurs.</p>
               <div class="blog-meta">

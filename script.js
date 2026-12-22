@@ -148,6 +148,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  document.getElementById('heroPrevBtn')?.addEventListener('click', () => {
+    showSlide(activeSlide - 1);
+    startCarousel();
+  });
+
+  document.getElementById('heroNextBtn')?.addEventListener('click', () => {
+    showSlide(activeSlide + 1);
+    startCarousel();
+  });
+
   startCarousel();
 
   // 4. Scroll Reveal & Stat Counter Animations
@@ -262,25 +272,51 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Poultry Feeding Systems',
       category: 'Layer & Broiler Poultry Equipment',
       img: 'assets/images/equipment-studio.png',
-      desc: 'Automatic feeding equipment engineered for uniform feed distribution, reduced feed wastage, and efficient poultry farm operations.',
+      desc: 'Automatic feeding equipment engineered for uniform feed distribution, reduced feed wastage, and efficient commercial poultry farm operations.',
       specs: [
         'Suitable for both Layer and Broiler commercial sheds',
         'Durable heavy-duty pans and galvanized feed delivery tubes',
         'Adjustable feed level control for different bird growth stages',
-        'Low maintenance drive motors and hopper assemblies'
-      ]
+        'Low-maintenance drive motors and hopper assemblies'
+      ],
+      table: [
+        ['Equipment Category', 'Automatic Poultry Feeding System'],
+        ['Farm Compatibility', 'Layer & Broiler Poultry Sheds'],
+        ['Primary Components', 'Feed Hopper, Auger/Delivery Tube, Automatic Feed Pans, Drive Unit'],
+        ['Operation Mode', 'Automated Line Distribution with Adjustable Feed Level'],
+        ['Installation & Service', 'Turnkey installation and 24/7 after-sales support']
+      ],
+      operating: 'Designed for continuous daily feeding cycles in open and environmentally controlled (EC) sheds, keeping feed clean and minimizing spillage across the flock.',
+      range: [
+        { name: 'Automatic Pan Feeder Line', note: 'Uniform broiler & grower feeding', img: 'assets/images/poultry-interior.png' },
+        { name: 'Hopper & Drive Assembly', note: 'Reliable automated feed delivery', img: 'assets/images/equipment-studio.png' }
+      ],
+      related: ['drinking', 'ventilation', 'electrical']
     },
     drinking: {
       title: 'Automatic Drinking Systems',
       category: 'Layer & Broiler Poultry Equipment',
       img: 'assets/images/poultry-interior.png',
-      desc: 'Clean, closed-line automatic nipple watering and drinking equipment designed to keep litter dry and maintain bird hygiene.',
+      desc: 'Clean, closed-line automatic nipple watering and drinking equipment designed to keep litter dry and maintain hygienic bird hydration.',
       specs: [
         '360-degree stainless steel nipple drinkers with drip cups',
         'Precision water pressure regulators and flushing kits',
         'Supports medication dosing and clean water delivery',
-        'Available for Broiler floor systems and Layer cages'
-      ]
+        'Available for Broiler floor systems and Layer sheds'
+      ],
+      table: [
+        ['Equipment Category', 'Automatic Poultry Drinking System'],
+        ['Farm Compatibility', 'Layer & Broiler Poultry Sheds'],
+        ['Primary Components', 'Nipple Drinker Line, Drip Cups, Pressure Regulator, Winch Suspension'],
+        ['Operation Mode', 'Closed-Line Gravity/Regulated Water Supply'],
+        ['Installation & Service', 'Complete shed layout, installation & maintenance']
+      ],
+      operating: 'Height-adjustable winch suspension lets farm operators raise drinking lines as birds grow, keeping litter dry and reducing water contamination.',
+      range: [
+        { name: 'Nipple Drinker Line', note: '360-degree hygienic water access', img: 'assets/images/poultry-interior.png' },
+        { name: 'Pressure Regulator & Line Kit', note: 'Consistent flow across shed length', img: 'assets/images/equipment-studio.png' }
+      ],
+      related: ['feeding', 'cooling', 'environmental']
     },
     ventilation: {
       title: 'Exhaust & Ventilation Fans',
@@ -289,22 +325,48 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'High-efficiency air circulation and poultry shed exhaust ventilation solutions for optimal tunnel ventilation and bird comfort.',
       specs: [
         'Corrosion-resistant galvanized housing and shutters',
-        'High airflow capacity with low power consumption',
+        'High airflow capacity with efficient motor performance',
         'Balanced blades for smooth, low-noise operation',
         'Ideal for Environmentally Controlled (EC) poultry sheds'
-      ]
+      ],
+      table: [
+        ['Equipment Category', 'Exhaust & Circulation Ventilation'],
+        ['Farm Compatibility', 'EC Sheds, Layer & Broiler Farms'],
+        ['Primary Components', 'Galvanized Box Frame, Impeller Blades, Shutters, Drive Motor'],
+        ['Operation Mode', 'Continuous or Controller-Staged Exhaust'],
+        ['Installation & Service', 'End-wall mounting, electrical wiring & service']
+      ],
+      operating: 'Mounted along shed end-walls to pull fresh air through cooling pads or side inlets, removing heat, moisture, and ammonia buildup.',
+      range: [
+        { name: 'Box Exhaust Fan', note: 'Tunnel ventilation for EC sheds', img: 'assets/images/equipment-studio.png' },
+        { name: 'EC Shed Exhaust Bank', note: 'Multi-fan airflow configuration', img: 'assets/images/hero-farm.png' }
+      ],
+      related: ['cooling', 'environmental', 'electrical']
     },
     cooling: {
       title: 'Cooling Pad Systems',
       category: 'Temperature Management & Cooling',
       img: 'assets/images/hero-farm.png',
-      desc: 'Evaporative cellulose cooling pad systems that lower shed temperatures during peak summer conditions.',
+      desc: 'Evaporative cellulose cooling pad systems that lower shed temperatures and maintain bird comfort during peak summer conditions.',
       specs: [
         'High-absorption fluted cellulose cooling pads',
-        'Aluminum or PVC perimeter frames with water distribution header',
-        'Uniform wetting for maximum evaporative cooling efficiency',
+        'Perimeter frames with uniform water distribution header',
+        'Effective evaporative cooling in hot regional climates',
         'Integrates seamlessly with exhaust fans and climate controllers'
-      ]
+      ],
+      table: [
+        ['Equipment Category', 'Evaporative Cooling Pad System'],
+        ['Farm Compatibility', 'EC Poultry Sheds (Layer & Broiler)'],
+        ['Primary Components', 'Cellulose Cooling Pads, Gutter/Frame, Circulation Pump'],
+        ['Operation Mode', 'Pump-Driven Evaporative Cooling with Exhaust Airflow'],
+        ['Installation & Service', 'Custom shed sizing, plumbing & commissioning']
+      ],
+      operating: 'Pairs with end-wall exhaust fans to draw warm outside air through wetted cellulose pads, reducing indoor shed temperature naturally.',
+      range: [
+        { name: 'Cellulose Cooling Pad Wall', note: 'High-efficiency evaporative cooling', img: 'assets/images/hero-farm.png' },
+        { name: 'EC Climate Integration', note: 'Paired with exhaust & controllers', img: 'assets/images/poultry-interior.png' }
+      ],
+      related: ['ventilation', 'environmental', 'drinking']
     },
     electrical: {
       title: 'Electrical Control Panels',
@@ -316,7 +378,20 @@ document.addEventListener('DOMContentLoaded', () => {
         'Clear indicator lamps and manual/auto changeover switches',
         'Engineered for continuous 24/7 poultry farm operation',
         'Supported by our installation and electrical service team'
-      ]
+      ],
+      table: [
+        ['Equipment Category', 'Electrical Distribution & Control Panel'],
+        ['Farm Compatibility', 'Layer, Broiler & EC Poultry Farms'],
+        ['Primary Components', 'Main Isolator, Contactors, Relays, Indicators, Wiring'],
+        ['Operation Mode', 'Manual / Automated Equipment Switching'],
+        ['Installation & Service', 'On-site electrical setup & 24/7 technical support']
+      ],
+      operating: 'Centralizes power control and equipment protection inside the farm control room for safe daily operation by farm staff.',
+      range: [
+        { name: 'Main Farm Control Panel', note: 'Dedicated feeder, fan & pump circuits', img: 'assets/images/equipment-studio.png' },
+        { name: 'Shed Electrical Integration', note: 'Complete wiring & safety protection', img: 'assets/images/shed-construction.png' }
+      ],
+      related: ['environmental', 'ventilation', 'feeding']
     },
     environmental: {
       title: 'Environmental Control Systems',
@@ -326,30 +401,122 @@ document.addEventListener('DOMContentLoaded', () => {
       specs: [
         'Digital temperature and humidity sensor integration',
         'Multi-stage fan and cooling pad automation',
-        'Alarm alerts for temperature or power variations',
-        'Improves bird survival rate and feed conversion efficiency'
-      ]
+        'Alert support for temperature or power variations',
+        'Supports flock uniformity and feed conversion efficiency'
+      ],
+      table: [
+        ['Equipment Category', 'Automated Environmental Controller'],
+        ['Farm Compatibility', 'Environmentally Controlled (EC) Sheds'],
+        ['Primary Components', 'Digital Controller Unit, Temp/Humidity Sensors, Stage Outputs'],
+        ['Operation Mode', 'Automated Sensor-Based Climate Staging'],
+        ['Installation & Service', 'Calibration, commissioning & operator training']
+      ],
+      operating: 'Continuously reads shed sensors and automatically stages ventilation fans and cooling pumps to maintain target flock comfort.',
+      range: [
+        { name: 'Digital Climate Controller', note: 'Automated fan & cooling staging', img: 'assets/images/poultry-interior.png' },
+        { name: 'EC Shed Automation Suite', note: 'Integrated sensors & electrical panel', img: 'assets/images/hero-farm.png' }
+      ],
+      related: ['ventilation', 'cooling', 'electrical']
     }
   };
 
-  document.querySelectorAll('.view-product-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const p = productData[btn.dataset.product];
-      if (!p) return;
-      openInfoModal(`
-        <img src="${p.img}" alt="${p.title}" style="width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:16px;" />
-        <span class="eyebrow-line">${p.category}</span>
-        <h2 id="infoModalTitle" style="margin-bottom:10px;">${p.title}</h2>
-        <p style="color:#526477;">${p.desc}</p>
-        <h4 style="margin:14px 0 8px;">Key Features &amp; Applications</h4>
-        <ul style="padding-left:18px;color:#132538;margin-bottom:20px;">
-          ${p.specs.map((s) => `<li style="margin-bottom:6px;">${s}</li>`).join('')}
+  function renderProductModal(productKey) {
+    const p = productData[productKey];
+    if (!p) return;
+
+    const waText = encodeURIComponent(
+      `Hello VE AGRO INDUSTRIES PVT LTD, I would like a quotation for ${p.title}.`
+    );
+
+    openInfoModal(`
+      <div class="pd-hero">
+        <img src="${p.img}" alt="${p.title}" />
+        <div>
+          <span class="eyebrow-line">${p.category}</span>
+          <h2 id="infoModalTitle" style="margin-bottom:8px;">${p.title}</h2>
+          <p style="color:#526477;margin:0;">${p.desc}</p>
+        </div>
+      </div>
+
+      <div class="pd-section">
+        <h4>Key Features &amp; Advantages</h4>
+        <ul class="pd-features-grid">
+          ${p.specs.map((s) => `<li><i class="fa-solid fa-circle-check"></i><span>${s}</span></li>`).join('')}
         </ul>
-        <button class="btn btn-primary btn-block" data-modal-quote="Poultry Equipment Manufacturing">
-          Request Quotation for ${p.title} <i class="fa-solid fa-arrow-right"></i>
+      </div>
+
+      <div class="pd-section">
+        <h4>Product Range</h4>
+        <div class="pd-range-grid">
+          ${p.range
+            .map(
+              (r) => `
+            <div class="pd-range-card">
+              <img src="${r.img}" alt="${r.name}" />
+              <div>
+                <strong>${r.name}</strong>
+                <span>${r.note}</span>
+              </div>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="pd-section">
+        <h4>Technical &amp; Application Overview</h4>
+        <table class="pd-spec-table">
+          <tbody>
+            ${p.table.map((row) => `<tr><th>${row[0]}</th><td>${row[1]}</td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pd-section">
+        <h4>Applications &amp; Operating Information</h4>
+        <p style="color:#526477;font-size:0.9rem;margin:0;">${p.operating}</p>
+      </div>
+
+      <div class="pd-section">
+        <h4>Related Products</h4>
+        <div class="pd-related-grid">
+          ${p.related
+            .map((relKey) => {
+              const rp = productData[relKey];
+              return `
+                <button type="button" class="pd-related-btn" data-related-product="${relKey}">
+                  <img src="${rp.img}" alt="${rp.title}" />
+                  <span>${rp.title}</span>
+                </button>`;
+            })
+            .join('')}
+        </div>
+      </div>
+
+      <div class="pd-cta-row">
+        <button class="btn btn-primary" data-modal-quote="Poultry Equipment Manufacturing">
+          Request a Quote <i class="fa-solid fa-arrow-right"></i>
         </button>
-      `);
+        <a
+          href="https://wa.me/918074080746?text=${waText}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp"
+        >
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Enquiry
+        </a>
+      </div>
+    `);
+
+    infoModalBody.querySelectorAll('[data-related-product]').forEach((relBtn) => {
+      relBtn.addEventListener('click', () => {
+        renderProductModal(relBtn.getAttribute('data-related-product'));
+      });
     });
+  }
+
+  document.querySelectorAll('.view-product-btn').forEach((btn) => {
+    btn.addEventListener('click', () => renderProductModal(btn.dataset.product));
   });
 
   const projectData = {
