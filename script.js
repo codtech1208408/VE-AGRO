@@ -296,7 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
     drinking: {
       title: 'Automatic Drinking Systems',
       category: 'Layer & Broiler Poultry Equipment',
-      img: 'assets/images/poultry-interior.png',
+      img: 'assets/images/product-drinking.jpg',
       desc: 'Clean, closed-line automatic nipple watering and drinking equipment designed to keep litter dry and maintain hygienic bird hydration.',
       specs: [
         '360-degree stainless steel nipple drinkers with drip cups',
@@ -321,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ventilation: {
       title: 'Exhaust & Ventilation Fans',
       category: 'Air Circulation & Shed Ventilation',
-      img: 'assets/images/equipment-studio.png',
+      img: 'assets/images/product-ventilation.jpg',
       desc: 'High-efficiency air circulation and poultry shed exhaust ventilation solutions for optimal tunnel ventilation and bird comfort.',
       specs: [
         'Corrosion-resistant galvanized housing and shutters',
@@ -346,7 +346,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cooling: {
       title: 'Cooling Pad Systems',
       category: 'Temperature Management & Cooling',
-      img: 'assets/images/hero-farm.png',
+      img: 'assets/images/product-cooling.jpg',
       desc: 'Evaporative cellulose cooling pad systems that lower shed temperatures and maintain bird comfort during peak summer conditions.',
       specs: [
         'High-absorption fluted cellulose cooling pads',
@@ -371,7 +371,7 @@ document.addEventListener('DOMContentLoaded', () => {
     electrical: {
       title: 'Electrical Control Panels',
       category: 'Poultry Farm Automation & Safety',
-      img: 'assets/images/equipment-studio.png',
+      img: 'assets/images/product-electrical.jpg',
       desc: 'Custom-built electrical control panels for safe, reliable power distribution across feeding, drinking, lighting, and ventilation equipment.',
       specs: [
         'Overload, phase-failure, and short-circuit protection',
@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
     environmental: {
       title: 'Environmental Control Systems',
       category: 'Automated Climate Control',
-      img: 'assets/images/poultry-interior.png',
+      img: 'assets/images/product-environmental.jpg',
       desc: 'Smart poultry farm automation controllers that monitor shed temperature and humidity to automatically stage fans and cooling pads.',
       specs: [
         'Digital temperature and humidity sensor integration',
