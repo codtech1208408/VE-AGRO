@@ -1153,6 +1153,22 @@ main {
   margin-bottom: 16px;
 }
 
+.leader-photo {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 4px solid var(--agro-green-light);
+  box-shadow: 0 8px 22px rgba(13, 43, 75, 0.15);
+  margin: 0 auto;
+}
+
+.text-center-btn {
+  text-align: center;
+  margin-top: 28px;
+}
+
 .leader-initials {
   width: 110px;
   height: 110px;
