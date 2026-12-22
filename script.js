@@ -5,6 +5,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Sticky Header Shadow & Separate Page Navigation
   const header = document.getElementById('siteHeader');
+  const scrollProgressBar = document.getElementById('scrollProgressBar');
   const navLinks = document.querySelectorAll('.desktop-nav .nav-link');
   const appPages = document.querySelectorAll('.app-page');
   const pageIds = new Set(Array.from(appPages).map((p) => p.dataset.page));
@@ -15,6 +16,12 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
       header.classList.remove('scrolled');
     }
+
+    if (scrollProgressBar) {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      scrollProgressBar.style.width = `${pct}%`;
+    }
   }
 
   window.addEventListener('scroll', updateHeaderShadow, { passive: true });
@@ -22,8 +29,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function revealActivePageElements(pageEl) {
     if (!pageEl) return;
-    pageEl.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach((el) => {
-      el.classList.add('is-visible');
+    const targets = pageEl.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
+    targets.forEach((el, idx) => {
+      el.classList.remove('is-visible');
+      el.style.transitionDelay = `${Math.min(idx * 0.045, 0.35)}s`;
+    });
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        targets.forEach((el) => el.classList.add('is-visible'));
+      });
     });
   }
 
