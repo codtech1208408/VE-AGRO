@@ -1,0 +1,9 @@
+# Reference recordings & screenshots
+*.mp4
+image.png
+image copy.png
+image copy 2.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
