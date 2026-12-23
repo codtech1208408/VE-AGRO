@@ -646,11 +646,11 @@ document.addEventListener('DOMContentLoaded', () => {
             ${pr.images
               .map(
                 (src) =>
-                  `<img src="${src}" alt="${pr.title}" style="width:100%;height:200px;object-fit:cover;border-radius:10px;" />`
+                  `<img src="${src}" alt="${pr.title}" style="width:100%;height:240px;object-fit:contain;background:#f1f5f9;border-radius:10px;" />`
               )
               .join('')}
            </div>`
-        : `<img src="${pr.img}" alt="${pr.title}" style="width:100%;height:230px;object-fit:cover;border-radius:10px;margin-bottom:16px;" />`;
+        : `<img src="${pr.img}" alt="${pr.title}" style="width:100%;max-height:320px;object-fit:contain;background:#f1f5f9;border-radius:10px;margin-bottom:16px;" />`;
 
       openInfoModal(`
         ${photoHtml}

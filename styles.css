@@ -1628,14 +1628,18 @@ main {
 
 .project-img {
   position: relative;
-  height: 190px;
+  height: 240px;
+  background: #f1f5f9;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.5s ease;
 }
 
