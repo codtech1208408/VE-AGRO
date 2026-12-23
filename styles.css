@@ -1628,7 +1628,7 @@ main {
 
 .project-img {
   position: relative;
-  height: 240px;
+  height: 220px;
   background: #f1f5f9;
   overflow: hidden;
 }
@@ -1639,10 +1639,6 @@ main {
   object-fit: cover;
   object-position: center;
   transition: transform 0.5s ease;
-}
-
-.project-img img.pos-top {
-  object-position: center 18%;
 }
 
 .project-card:hover .project-img img {
