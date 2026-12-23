@@ -582,15 +582,20 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Poultry farm civil and structural shed construction work in Satya Sai District.'
     },
     proj9: {
-      title: 'Kodapaganipalli Poultry Project',
+      title: 'Kodapaganipalli Project – 1',
       location: 'Kodapaganipalli, Satya Sai Dist',
       type: 'Poultry Construction & Turnkey Work',
       capacity: 'Satya Sai Dist',
-      images: [
-        'assets/images/projects/proj-kodapaganipalli-1.png',
-        'assets/images/projects/proj-kodapaganipalli-2.png'
-      ],
-      desc: 'Poultry farm construction and infrastructure execution at Kodapaganipalli, Satya Sai District.'
+      img: 'assets/images/projects/proj-kodapaganipalli-1.png',
+      desc: 'Poultry farm construction and site infrastructure execution at Kodapaganipalli, Satya Sai District.'
+    },
+    proj15: {
+      title: 'Kodapaganipalli Project – 2',
+      location: 'Kodapaganipalli, Satya Sai Dist',
+      type: 'Poultry Construction & Turnkey Work',
+      capacity: 'Satya Sai Dist',
+      img: 'assets/images/projects/proj-kodapaganipalli-2.png',
+      desc: 'Civil and structural poultry shed infrastructure at Kodapaganipalli, Satya Sai District.'
     },
     proj10: {
       title: 'Jallapalli Poultry Farm',
@@ -601,15 +606,20 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'Poultry shed infrastructure and farm development at Jallapalli.'
     },
     proj11: {
-      title: 'Sai Venkat Poultry',
+      title: 'Sai Venkat Poultry – 1',
       location: 'Visakhapatnam',
       type: 'Poultry Farm Project',
       capacity: 'Visakhapatnam',
-      images: [
-        'assets/images/projects/proj-saivenkat-1.png',
-        'assets/images/projects/proj-saivenkat-2.png'
-      ],
-      desc: 'Poultry farm project delivered for Sai Venkat Poultry at Visakhapatnam.'
+      img: 'assets/images/projects/proj-saivenkat-1.png',
+      desc: 'Poultry farm shed construction delivered for Sai Venkat Poultry at Visakhapatnam.'
+    },
+    proj16: {
+      title: 'Sai Venkat Poultry – 2',
+      location: 'Visakhapatnam',
+      type: 'Poultry Farm Project',
+      capacity: 'Visakhapatnam',
+      img: 'assets/images/projects/proj-saivenkat-2.png',
+      desc: 'Poultry farm infrastructure delivered for Sai Venkat Poultry at Visakhapatnam.'
     },
     proj12: {
       title: 'Kanaka Durga Poultry',
