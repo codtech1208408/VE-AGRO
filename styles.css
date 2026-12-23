@@ -1610,6 +1610,7 @@ main {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+  align-items: start;
 }
 
 .project-card {
@@ -1645,30 +1646,13 @@ main {
   transform: scale(1.06);
 }
 
-.project-img-portrait .project-blur-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+.project-img-auto {
+  height: auto;
+}
+
+.project-img-auto img {
+  height: auto;
   object-fit: cover;
-  filter: blur(18px) brightness(0.88);
-  transform: scale(1.18);
-  z-index: 0;
-}
-
-.project-img-portrait .project-portrait-fg {
-  position: relative;
-  z-index: 1;
-  width: auto;
-  max-width: 100%;
-  height: 100%;
-  margin: 0 auto;
-  display: block;
-  object-fit: contain;
-}
-
-.project-img-portrait .project-tag {
-  z-index: 2;
 }
 
 .project-tag {
