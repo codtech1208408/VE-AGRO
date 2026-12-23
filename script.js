@@ -27,16 +27,29 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', updateHeaderShadow, { passive: true });
   updateHeaderShadow();
 
+  // 4. Scroll Reveal & Stat Counter Animations
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -16px 0px' }
+  );
+
   function revealActivePageElements(pageEl) {
     if (!pageEl) return;
     const targets = pageEl.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
-    targets.forEach((el, idx) => {
+    targets.forEach((el) => {
       el.classList.remove('is-visible');
-      el.style.transitionDelay = `${Math.min(idx * 0.045, 0.35)}s`;
+      revealObserver.unobserve(el);
     });
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
-        targets.forEach((el) => el.classList.add('is-visible'));
+        targets.forEach((el) => revealObserver.observe(el));
       });
     });
   }
@@ -159,22 +172,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   startCarousel();
-
-  // 4. Scroll Reveal & Stat Counter Animations
-  const revealEls = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
-  const revealObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
-  );
-
-  revealEls.forEach((el) => revealObserver.observe(el));
 
   const counters = document.querySelectorAll('.counter');
   const counterObserver = new IntersectionObserver(
