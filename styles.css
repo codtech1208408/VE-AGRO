@@ -2767,6 +2767,11 @@ main {
 
   main {
     padding-top: 96px;
+    padding-bottom: 28px;
+  }
+
+  .section-pad {
+    padding: 36px 0 48px;
   }
 
   .container {
