@@ -540,6 +540,100 @@ document.addEventListener('DOMContentLoaded', () => {
       capacity: '1,20,000 Birds',
       img: 'assets/images/poultry-interior.png',
       desc: 'High-capacity Environmentally Controlled (EC) poultry farm equipped with exhaust ventilation fans, evaporative cooling pad systems, and automated environmental controllers.'
+    },
+    proj4: {
+      title: 'Jallapalli – 2 Broiler Houses Turnkey Project',
+      location: 'Jallapalli, Siddipet Dist',
+      type: 'Broiler Turnkey Project',
+      capacity: '2 Broiler Houses',
+      img: 'assets/images/projects/proj-jallapalli-turnkey.png',
+      desc: 'Turnkey execution of 2 commercial broiler poultry houses at Jallapalli, Siddipet District, covering civil works, structural shed fabrication, and equipment setup.'
+    },
+    proj5: {
+      title: 'Y. Sankar Rao Poultry Farm',
+      location: 'Jallapalli',
+      type: 'Customer Poultry Project',
+      capacity: 'Customer: Y. Sankar Rao',
+      img: 'assets/images/projects/proj-jallapalli-sankar.png',
+      desc: 'Completed poultry farm infrastructure delivered for customer Y. Sankar Rao at Jallapalli.'
+    },
+    proj6: {
+      title: 'Sushant Reddy – 2 Broiler Houses',
+      location: 'Kamareddy',
+      type: 'Broiler Turnkey Project',
+      capacity: '2 Broiler Houses Completed',
+      img: 'assets/images/projects/proj-kamareddy-sushant.png',
+      desc: '2 commercial broiler houses completed for Sushant Reddy at Kamareddy.'
+    },
+    proj7: {
+      title: 'Eatlaerravalli Construction Project',
+      location: 'Eatlaerravalli, Shabad Mandal, Hyderabad (Near Saibaba Temple)',
+      type: 'Poultry Farm Construction (Under Construction)',
+      capacity: 'Under Construction',
+      img: 'assets/images/projects/proj-eatlaerravalli-shabad.png',
+      desc: 'Ongoing poultry shed construction near Saibaba Temple at Eatlaerravalli, Shabad Mandal, Hyderabad.'
+    },
+    proj8: {
+      title: 'Satya Sai Dist Construction Work',
+      location: 'Satya Sai Dist',
+      type: 'Poultry Civil & Shed Construction',
+      capacity: 'Construction Work',
+      img: 'assets/images/projects/proj-satyasai-1.png',
+      desc: 'Poultry farm civil and structural shed construction work in Satya Sai District.'
+    },
+    proj9: {
+      title: 'Kodapaganipalli Poultry Project',
+      location: 'Kodapaganipalli, Satya Sai Dist',
+      type: 'Poultry Construction & Turnkey Work',
+      capacity: 'Satya Sai Dist',
+      images: [
+        'assets/images/projects/proj-kodapaganipalli-1.png',
+        'assets/images/projects/proj-kodapaganipalli-2.png'
+      ],
+      desc: 'Poultry farm construction and infrastructure execution at Kodapaganipalli, Satya Sai District.'
+    },
+    proj10: {
+      title: 'Jallapalli Poultry Farm',
+      location: 'Jallapalli',
+      type: 'Poultry Farm Project',
+      capacity: 'Jallapalli',
+      img: 'assets/images/projects/proj-jallapalli-2.png',
+      desc: 'Poultry shed infrastructure and farm development at Jallapalli.'
+    },
+    proj11: {
+      title: 'Sai Venkat Poultry',
+      location: 'Visakhapatnam',
+      type: 'Poultry Farm Project',
+      capacity: 'Visakhapatnam',
+      images: [
+        'assets/images/projects/proj-saivenkat-1.png',
+        'assets/images/projects/proj-saivenkat-2.png'
+      ],
+      desc: 'Poultry farm project delivered for Sai Venkat Poultry at Visakhapatnam.'
+    },
+    proj12: {
+      title: 'Kanaka Durga Poultry',
+      location: 'Kanimeraka, Vizianagaram',
+      type: 'Poultry Farm Project',
+      capacity: 'Vizianagaram',
+      img: 'assets/images/projects/proj-kanakadurga.png',
+      desc: 'Poultry farm project delivered for Kanaka Durga Poultry at Kanimeraka, Vizianagaram.'
+    },
+    proj13: {
+      title: 'Eatlaerravalli Poultry Farm',
+      location: 'Eatlaerravalli, Hyderabad',
+      type: 'Poultry Farm Project',
+      capacity: 'Hyderabad',
+      img: 'assets/images/projects/proj-eatlaerravalli-hyd.png',
+      desc: 'Poultry shed construction and equipment installation at Eatlaerravalli, Hyderabad.'
+    },
+    proj14: {
+      title: 'Eatla Erravalli (Nagarguda)',
+      location: 'Eatla Erravalli, Nagarguda, Hyderabad',
+      type: 'Poultry Farm Project',
+      capacity: 'Hyderabad',
+      img: 'assets/images/projects/proj-eatlaerravalli-nagarguda.png',
+      desc: 'Poultry farm infrastructure project at Eatla Erravalli, Nagarguda, Hyderabad.'
     }
   };
 
@@ -547,12 +641,23 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => {
       const pr = projectData[btn.dataset.project];
       if (!pr) return;
+      const photoHtml = pr.images
+        ? `<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px;">
+            ${pr.images
+              .map(
+                (src) =>
+                  `<img src="${src}" alt="${pr.title}" style="width:100%;height:200px;object-fit:cover;border-radius:10px;" />`
+              )
+              .join('')}
+           </div>`
+        : `<img src="${pr.img}" alt="${pr.title}" style="width:100%;height:230px;object-fit:cover;border-radius:10px;margin-bottom:16px;" />`;
+
       openInfoModal(`
-        <img src="${pr.img}" alt="${pr.title}" style="width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:16px;" />
+        ${photoHtml}
         <span class="eyebrow-line">${pr.type}</span>
         <h2 id="infoModalTitle" style="margin-bottom:10px;">${pr.title}</h2>
         <p style="margin:0 0 6px;"><strong>Location:</strong> ${pr.location}</p>
-        <p style="margin:0 0 12px;"><strong>Capacity:</strong> ${pr.capacity}</p>
+        <p style="margin:0 0 12px;"><strong>Details:</strong> ${pr.capacity}</p>
         <p style="color:#526477;margin-bottom:20px;">${pr.desc}</p>
         <button class="btn btn-primary btn-block" data-modal-quote="Turnkey Poultry Projects">
           Enquire Similar Project <i class="fa-solid fa-arrow-right"></i>
