@@ -634,6 +634,14 @@ document.addEventListener('DOMContentLoaded', () => {
       capacity: 'Hyderabad',
       img: 'assets/images/projects/proj-eatlaerravalli-nagarguda.png',
       desc: 'Poultry farm infrastructure project at Eatla Erravalli, Nagarguda, Hyderabad.'
+    },
+    proj15: {
+      title: 'Kanaka Durga Poultry Farm',
+      location: 'Kanimeraka, Vijayanagaram',
+      type: 'Customer & Project Owner',
+      capacity: 'Owner: Sri. M Durgaprasad',
+      img: 'assets/images/projects/proj-kanakadurga-owner.png',
+      desc: 'Kanaka Durga Poultry Farm — Owner: Sri. M Durgaprasad, located at Kanimeraka, Vijayanagaram.'
     }
   };
 
